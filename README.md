@@ -1,3 +1,24 @@
+# PaintMyMesh
+
+Version 1.0.0. A Unity 6 package for URP (`com.mmelooch.paintmymesh`).
+
+PaintMyMesh is for programmers who would rather stay in Unity than learn the painting side of Blender. UV mapping, unwrapping, and painting a texture by hand look like a long, fiddly job when all you wanted was a mesh that looks finished. This tool is the shortcut. You name the surfaces once, import the mesh, and do the rest with sliders.
+
+You are not baking a texture, and you are not learning a paint program. You label parts of one mesh, then finish each label in Unity. The same controls are on every part. A name such as Skin or Eyes only fills a starting look the first time that slot appears. After that, every slot is yours to change.
+
+## What you can do
+
+Open **PaintMyMesh → Paint**, select the imported mesh, and work through its material slots.
+
+- Add as many colors as you want. They blend into each other, so a surface can shift softly instead of breaking into hard patches. The shader mixes up to 32.
+- Drop in your own pictures, such as freckles, up to 8 on a slot. Move each one with Horizontal, Vertical, Size, Turn, and Opacity. If the mesh has no UVs, Side picks Front, Side, or Top. Pictures with a transparent background work best.
+- Shape the surface with Roughness, Metal, Grain, Fine grain, Oil, Translucency, Creases, Edge light, and Edge rough. Variation size, Grain size, and Fine grain size set how large those patterns are.
+- **Save mesh** stores the whole mesh in one go: every slot, every color, every picture, and every slider. Pick that saved mesh later to load it back.
+- **Paint mesh** puts the finish on the model. After the first paint, slider changes show up as you edit.
+- **Clear** wipes the colors and pictures and puts the effect sliders back to a blank start.
+
+No unwrap is required. Detail is projected onto the mesh. If the model already has UVs, pictures follow those instead.
+
 # Preparing a mesh
 
 You are not painting a texture. You are labeling parts of a model so each part can get its own color later.
