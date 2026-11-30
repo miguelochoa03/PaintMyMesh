@@ -2,6 +2,7 @@
     "name": "com.mmelooch.paintmymesh",
     "displayName": "PaintMyMesh",
     "version": "1.0.0",
+    "license": "MIT",
     "description": "Finish imported meshes from their material names. Sliders and a shared pore detail, no unwrap and no painted texture.",
     "author": {
         "name": "Miguel Melo Ochoa",

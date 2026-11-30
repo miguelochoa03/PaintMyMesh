@@ -1,6 +1,6 @@
 # PaintMyMesh
 
-Version 1.0.0. A Unity 6 package for URP (`com.mmelooch.paintmymesh`).
+Version 1.0.0. A Unity 6 package for URP (`com.mmelooch.paintmymesh`). Released under the MIT License. Anyone can use it, including in their own games. Copies have to keep the copyright notice.
 
 PaintMyMesh is for programmers who would rather stay in Unity than learn the painting side of Blender. UV mapping, unwrapping, and painting a texture by hand look like a long, fiddly job when all you wanted was a mesh that looks finished. This tool is the shortcut. You name the surfaces once, import the mesh, and do the rest with sliders.
 
